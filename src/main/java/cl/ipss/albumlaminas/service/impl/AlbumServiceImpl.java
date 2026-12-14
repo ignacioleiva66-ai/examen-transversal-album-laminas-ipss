@@ -17,7 +17,7 @@ import java.util.List;
  * Implementacion de la logica de negocio para la gestion de albumes.
  */
 @Service
-@Transactional
+@Transactional(readOnly = true)
 public class AlbumServiceImpl implements AlbumService {
 
     private final AlbumRepository albumRepository;
@@ -29,6 +29,7 @@ public class AlbumServiceImpl implements AlbumService {
     }
 
     @Override
+    @Transactional(rollbackFor = Exception.class)
     public AlbumResponseDTO crear(AlbumRequestDTO request) {
         if (albumRepository.existsByNombreIgnoreCase(request.getNombre().trim())) {
             throw new BusinessValidationException(
@@ -61,6 +62,7 @@ public class AlbumServiceImpl implements AlbumService {
     }
 
     @Override
+    @Transactional(rollbackFor = Exception.class)
     public AlbumResponseDTO actualizar(Long id, AlbumRequestDTO request) {
         Album album = buscarAlbumOrThrow(id);
 
@@ -81,6 +83,7 @@ public class AlbumServiceImpl implements AlbumService {
     }
 
     @Override
+    @Transactional(rollbackFor = Exception.class)
     public void eliminar(Long id) {
         Album album = buscarAlbumOrThrow(id);
         String nombre = album.getNombre();

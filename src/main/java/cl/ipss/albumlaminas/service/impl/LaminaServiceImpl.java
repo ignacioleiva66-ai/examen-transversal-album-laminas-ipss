@@ -25,7 +25,7 @@ import java.util.*;
  * Implementacion de la logica de negocio para la gestion de laminas de un album.
  */
 @Service
-@Transactional
+@Transactional(readOnly = true)
 public class LaminaServiceImpl implements LaminaService {
 
     private static final Set<String> EXTENSIONES_PERMITIDAS = Set.of(".jpg", ".jpeg", ".png", ".webp");
@@ -47,6 +47,7 @@ public class LaminaServiceImpl implements LaminaService {
     }
 
     @Override
+    @Transactional(rollbackFor = Exception.class)
     public LaminaResponseDTO crear(Long albumId, LaminaRequestDTO request) {
         Album album = buscarAlbumOrThrow(albumId);
         validarNumeroDentroDeAlbum(album, request.getNumero());
@@ -69,6 +70,7 @@ public class LaminaServiceImpl implements LaminaService {
     }
 
     @Override
+    @Transactional(rollbackFor = Exception.class)
     public List<LaminaResponseDTO> crearLote(Long albumId, LaminaLoteRequestDTO request) {
         Album album = buscarAlbumOrThrow(albumId);
         List<LaminaResponseDTO> resultado = new ArrayList<>();
@@ -119,6 +121,7 @@ public class LaminaServiceImpl implements LaminaService {
     }
 
     @Override
+    @Transactional(rollbackFor = Exception.class)
     public LaminaResponseDTO actualizar(Long id, LaminaRequestDTO request) {
         Lamina lamina = buscarLaminaOrThrow(id);
         Album album = lamina.getAlbum();
@@ -140,6 +143,7 @@ public class LaminaServiceImpl implements LaminaService {
     }
 
     @Override
+    @Transactional(rollbackFor = Exception.class)
     public void eliminar(Long id) {
         Lamina lamina = buscarLaminaOrThrow(id);
         Integer numero = lamina.getNumero();
@@ -149,6 +153,7 @@ public class LaminaServiceImpl implements LaminaService {
     }
 
     @Override
+    @Transactional(rollbackFor = Exception.class)
     public LaminaResponseDTO subirFoto(Long id, MultipartFile archivo) {
         if (archivo == null || archivo.isEmpty()) {
             throw new BusinessValidationException("Debe seleccionar un archivo de imagen valido.");

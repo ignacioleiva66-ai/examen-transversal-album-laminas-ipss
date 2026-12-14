@@ -3,6 +3,7 @@ package cl.ipss.albumlaminas.entity;
 import jakarta.persistence.Column;
 import jakarta.persistence.EntityListeners;
 import jakarta.persistence.MappedSuperclass;
+import jakarta.persistence.Version;
 import org.springframework.data.annotation.CreatedBy;
 import org.springframework.data.annotation.CreatedDate;
 import org.springframework.data.annotation.LastModifiedBy;
@@ -34,6 +35,9 @@ public abstract class Auditable {
     @LastModifiedBy
     @Column(name = "modificado_por", length = 80)
     private String modificadoPor;
+
+    @Version
+    private Long version;
 
     public LocalDateTime getFechaCreacion() {
         return fechaCreacion;

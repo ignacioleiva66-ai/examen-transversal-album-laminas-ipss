@@ -29,5 +29,8 @@ release.properties
 .classpath
 .project
 
+# Variables de entorno locales
+.env
+
 # Uploads locales de prueba
 uploads/
