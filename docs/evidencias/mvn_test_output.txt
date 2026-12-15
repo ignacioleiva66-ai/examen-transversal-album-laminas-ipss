@@ -1,0 +1,75 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< cl.ipss:album-laminas >------------------------
+[INFO] Building album-laminas 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ album-laminas ---
+[INFO] Deleting C:\Users\nacho\.gemini\antigravity\scratch\album-laminas-ipss\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ album-laminas ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ album-laminas ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 29 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ album-laminas ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ album-laminas ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ album-laminas ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cl.ipss.albumlaminas.AlbumLaminaIntegrationTest
+21:51:32.667 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [cl.ipss.albumlaminas.AlbumLaminaIntegrationTest]: AlbumLaminaIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:51:32.830 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration cl.ipss.albumlaminas.AlbumLaminasApplication for test class cl.ipss.albumlaminas.AlbumLaminaIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-12-14T21:51:33.395-03:00  INFO 17628 --- [album-laminas] [           main] c.i.a.AlbumLaminaIntegrationTest         : Starting AlbumLaminaIntegrationTest using Java 17.0.14 with PID 17628 (started by nacho in C:\Users\nacho\.gemini\antigravity\scratch\album-laminas-ipss)
+2026-12-14T21:51:33.397-03:00  INFO 17628 --- [album-laminas] [           main] c.i.a.AlbumLaminaIntegrationTest         : No active profile set, falling back to 1 default profile: "default"
+2026-12-14T21:51:34.318-03:00  INFO 17628 --- [album-laminas] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-14T21:51:34.423-03:00  INFO 17628 --- [album-laminas] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 92 ms. Found 3 JPA repository interfaces.
+2026-12-14T21:51:35.174-03:00  INFO 17628 --- [album-laminas] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-14T21:51:35.281-03:00  INFO 17628 --- [album-laminas] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-12-14T21:51:35.352-03:00  INFO 17628 --- [album-laminas] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-14T21:51:35.878-03:00  INFO 17628 --- [album-laminas] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-14T21:51:35.925-03:00  INFO 17628 --- [album-laminas] [           main] com.zaxxer.hikari.HikariDataSource       : AlbumLaminasHikariPool - Starting...
+2026-12-14T21:51:36.200-03:00  INFO 17628 --- [album-laminas] [           main] com.zaxxer.hikari.pool.HikariPool        : AlbumLaminasHikariPool - Added connection conn0: url=jdbc:h2:mem:album_laminas_test user=SA
+2026-12-14T21:51:36.201-03:00  INFO 17628 --- [album-laminas] [           main] com.zaxxer.hikari.HikariDataSource       : AlbumLaminasHikariPool - Start completed.
+2026-12-14T21:51:37.613-03:00  INFO 17628 --- [album-laminas] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-14T21:51:37.640-03:00  INFO 17628 --- [album-laminas] [           main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@2d94279f] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-12-14T21:51:37.653-03:00  INFO 17628 --- [album-laminas] [           main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@6920fa35] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-12-14T21:51:37.688-03:00  INFO 17628 --- [album-laminas] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-14T21:51:38.883-03:00  INFO 17628 --- [album-laminas] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-14T21:51:38.883-03:00  INFO 17628 --- [album-laminas] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-14T21:51:38.885-03:00  INFO 17628 --- [album-laminas] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-14T21:51:38.907-03:00  INFO 17628 --- [album-laminas] [           main] c.i.a.AlbumLaminaIntegrationTest         : Started AlbumLaminaIntegrationTest in 5.86 seconds (process running for 7.132)
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.849 s -- in cl.ipss.albumlaminas.AlbumLaminaIntegrationTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  13.875 s
+[INFO] Finished at: 2026-12-14T21:51:40-03:00
+[INFO] ------------------------------------------------------------------------
