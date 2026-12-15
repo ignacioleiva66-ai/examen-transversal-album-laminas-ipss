@@ -1,18 +1,11 @@
-# Plan de Pruebas y Capturas de Pantalla (Screenshots) para el Informe
+# Plan de Pruebas y Evidencias (5 Capturas para el Informe)
 
-Realizar estas pruebas en orden usando **Postman** (con la aplicación ejecutándose en `http://localhost:8080` y MySQL activo).  
-Cada prueba indica el **screenshot exacto** que debes pegar en el informe Word/PDF.
+Importa el archivo [`album-laminas-ipss.postman_collection.json`](album-laminas-ipss.postman_collection.json) en **Postman** para ejecutar las pruebas en menos de 1 minuto con la aplicación corriendo en `http://localhost:8080`.
 
-| N° | Caso de Prueba | Método y Endpoint | Qué validar | Screenshot a tomar |
-|---|---|---|---|---|
-| 1 | Inicio y conexión MySQL | Consola del IDE + MySQL Workbench | Tablas `albums`, `laminas` y `audit_logs` creadas | Captura de consola Spring Boot iniciada sin errores (`Started AlbumLaminasApplication`) y esquema en MySQL |
-| 2 | Crear álbum válido | `POST /api/albums` | Respuesta `201 Created` con campos de auditoría | Captura de Postman mostrando Request JSON y Response `201` |
-| 3 | Validación de datos (error controlado) | `POST /api/albums` (nombre vacío o fecha futura) | Respuesta `400 Bad Request` con detalle por campo | Captura de Postman mostrando el JSON de error de `GlobalExceptionHandler` |
-| 4 | Listar y consultar álbum | `GET /api/albums` y `GET /api/albums/1` | Respuesta `200 OK` | Captura de Postman con el listado de álbumes |
-| 5 | Crear lámina individual | `POST /api/albums/1/laminas` | Respuesta `201 Created` con estado (`OBTENIDA` o `REPETIDA`) | Captura de Postman mostrando Request y Response `201` |
-| 6 | Carga masiva por lote | `POST /api/albums/1/laminas/lote` | Inserta nuevas y suma cantidad en repetidas | Captura de Postman enviando el arreglo `laminas` y respuesta `201` |
-| 7 | Carga opcional de foto | `POST /api/laminas/1/foto` (`form-data`) | Respuesta `200 OK` con `fotoRuta` generada | Captura de Postman en pestaña `Body -> form-data` con el archivo adjunto y respuesta `200` |
-| 8 | Listado de láminas faltantes | `GET /api/albums/1/laminas/faltantes` | Lista exacta de números faltantes y total | Captura de Postman mostrando `totalFaltantes` y `numerosFaltantes` |
-| 9 | Listado de láminas repetidas | `GET /api/albums/1/laminas/repetidas` | Muestra `cantidadTotal` y `cantidadRepetidas` por lámina | Captura de Postman mostrando el detalle de repetidas |
-| 10 | Actualizar y eliminar lámina/álbum | `PUT /api/laminas/1` y `DELETE /api/laminas/1` | `200 OK` al actualizar y `204 No Content` al eliminar | Captura de Postman mostrando la actualización y eliminación |
-| 11 | Auditoría en tiempo real | `GET /api/auditoria` | Registro cronológico de `CREATE`, `BATCH_CREATE`, `UPLOAD_FOTO`, `UPDATE`, `DELETE` | Captura de Postman mostrando la bitácora de `audit_logs` |
+| Caso | Prueba | Qué ejecutar | Qué capturar en el Screenshot |
+|---|---|---|---|
+| **1** | Arranque Spring Boot + Tablas MySQL | Ejecutar `.\mvnw.cmd spring-boot:run` y abrir MySQL Workbench | Consola mostrando `Started AlbumLaminasApplication` y las tablas `albums`, `laminas`, `audit_logs` en `album_laminas_db` |
+| **2** | CRUD Álbumes + Validación 400 | `POST /api/albums` (válido -> `201`) y `POST /api/albums` (inválido -> `400`) | Captura de Postman con el JSON `201 Created` y el JSON `400 Bad Request` detallado |
+| **3** | Carga Masiva + Foto Opcional | `POST /api/albums/1/laminas/lote` y `POST /api/laminas/1/foto` (`form-data`) | Captura de Postman enviando el arreglo `laminas` (`201`) y subiendo la foto (`200` con `fotoRuta`) |
+| **4** | Faltantes, Repetidas y Auditoría | `GET /api/albums/1/laminas/faltantes`, `/repetidas` y `GET /api/auditoria` | Captura de Postman mostrando `numerosFaltantes`, `cantidadRepetidas` y la bitácora `audit_logs` |
+| **5** | Pruebas Automatizadas JUnit 5 | Ejecutar `.\mvnw.cmd clean test` en PowerShell | Captura de la terminal mostrando `Tests run: 2, Failures: 0` y `BUILD SUCCESS` |

@@ -1,0 +1,191 @@
+{
+  "info": {
+    "name": "Examen Transversal IPSS - Albumes y Laminas",
+    "description": "Coleccion oficial de pruebas para la API REST de gestion de albumes y laminas (Java 17 + Spring Boot 3.3.5 + MySQL).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080/api"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Crear Album (201 Created)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "X-Usuario", "value": "ignacio.leiva" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Mundial Qatar 2022\",\n  \"imagen\": \"https://ejemplo.cl/qatar2022.jpg\",\n  \"fechaLanzamiento\": \"2022-08-24\",\n  \"tipoLaminas\": \"Normales, Holograficas, Especiales\",\n  \"totalLaminasEsperadas\": 100\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/albums",
+          "host": ["{{baseUrl}}"],
+          "path": ["albums"]
+        }
+      }
+    },
+    {
+      "name": "2. Error Validacion Album (400 Bad Request)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"\",\n  \"fechaLanzamiento\": \"2099-01-01\",\n  \"tipoLaminas\": \"\",\n  \"totalLaminasEsperadas\": 0\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/albums",
+          "host": ["{{baseUrl}}"],
+          "path": ["albums"]
+        }
+      }
+    },
+    {
+      "name": "3. Listar Albumes (200 OK)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/albums",
+          "host": ["{{baseUrl}}"],
+          "path": ["albums"]
+        }
+      }
+    },
+    {
+      "name": "4. Actualizar Album (200 OK)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "X-Usuario", "value": "daniel.barrera" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Mundial Qatar 2022 Edicion Oro\",\n  \"imagen\": \"https://ejemplo.cl/qatar2022-oro.jpg\",\n  \"fechaLanzamiento\": \"2022-08-24\",\n  \"tipoLaminas\": \"Normales, Holograficas, Doradas\",\n  \"totalLaminasEsperadas\": 100\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/albums/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["albums", "1"]
+        }
+      }
+    },
+    {
+      "name": "5. Crear Lamina Individual (201 Created)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "X-Usuario", "value": "matias.ramirez" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"numero\": 10,\n  \"nombre\": \"Lionel Messi\",\n  \"tipo\": \"Holografica\",\n  \"cantidad\": 3\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/albums/1/laminas",
+          "host": ["{{baseUrl}}"],
+          "path": ["albums", "1", "laminas"]
+        }
+      }
+    },
+    {
+      "name": "6. Carga Masiva por Lote (201 Created)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "X-Usuario", "value": "ignacio.leiva" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"laminas\": [\n    { \"numero\": 1, \"nombre\": \"Logo FIFA\", \"tipo\": \"Especial\", \"cantidad\": 1 },\n    { \"numero\": 7, \"nombre\": \"Cristiano Ronaldo\", \"tipo\": \"Normal\", \"cantidad\": 4 },\n    { \"numero\": 10, \"nombre\": \"Lionel Messi\", \"tipo\": \"Holografica\", \"cantidad\": 1 }\n  ]\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/albums/1/laminas/lote",
+          "host": ["{{baseUrl}}"],
+          "path": ["albums", "1", "laminas", "lote"]
+        }
+      }
+    },
+    {
+      "name": "7. Subir Foto Opcional de Lamina (200 OK)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "X-Usuario", "value": "matias.ramirez" }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "archivo",
+              "type": "file",
+              "src": ""
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/laminas/1/foto",
+          "host": ["{{baseUrl}}"],
+          "path": ["laminas", "1", "foto"]
+        }
+      }
+    },
+    {
+      "name": "8. Consultar Laminas Faltantes (200 OK)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/albums/1/laminas/faltantes",
+          "host": ["{{baseUrl}}"],
+          "path": ["albums", "1", "laminas", "faltantes"]
+        }
+      }
+    },
+    {
+      "name": "9. Consultar Laminas Repetidas (200 OK)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/albums/1/laminas/repetidas",
+          "host": ["{{baseUrl}}"],
+          "path": ["albums", "1", "laminas", "repetidas"]
+        }
+      }
+    },
+    {
+      "name": "10. Consultar Bitacora de Auditoria (200 OK)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/auditoria",
+          "host": ["{{baseUrl}}"],
+          "path": ["auditoria"]
+        }
+      }
+    },
+    {
+      "name": "11. Eliminar Lamina (204 No Content)",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          { "key": "X-Usuario", "value": "daniel.barrera" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/laminas/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["laminas", "1"]
+        }
+      }
+    }
+  ]
+}

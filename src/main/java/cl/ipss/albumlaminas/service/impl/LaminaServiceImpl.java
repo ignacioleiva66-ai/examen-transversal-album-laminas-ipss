@@ -4,6 +4,7 @@ import cl.ipss.albumlaminas.dto.*;
 import cl.ipss.albumlaminas.entity.Album;
 import cl.ipss.albumlaminas.entity.Lamina;
 import cl.ipss.albumlaminas.exception.BusinessValidationException;
+import cl.ipss.albumlaminas.exception.DuplicateResourceException;
 import cl.ipss.albumlaminas.exception.ResourceNotFoundException;
 import cl.ipss.albumlaminas.repository.AlbumRepository;
 import cl.ipss.albumlaminas.repository.LaminaRepository;
@@ -53,7 +54,7 @@ public class LaminaServiceImpl implements LaminaService {
         validarNumeroDentroDeAlbum(album, request.getNumero());
 
         if (laminaRepository.findByAlbumIdAndNumero(albumId, request.getNumero()).isPresent()) {
-            throw new BusinessValidationException(
+            throw new DuplicateResourceException(
                     "La lamina numero " + request.getNumero() + " ya existe en este album. "
                             + "Use actualizar o carga por lote para sumar unidades.");
         }
@@ -129,7 +130,7 @@ public class LaminaServiceImpl implements LaminaService {
 
         if (!lamina.getNumero().equals(request.getNumero())
                 && laminaRepository.findByAlbumIdAndNumero(album.getId(), request.getNumero()).isPresent()) {
-            throw new BusinessValidationException(
+            throw new DuplicateResourceException(
                     "Ya existe otra lamina con el numero " + request.getNumero() + " en este album.");
         }
 

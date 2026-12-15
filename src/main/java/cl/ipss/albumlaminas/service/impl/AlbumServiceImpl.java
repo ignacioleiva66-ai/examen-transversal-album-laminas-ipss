@@ -3,7 +3,7 @@ package cl.ipss.albumlaminas.service.impl;
 import cl.ipss.albumlaminas.dto.AlbumRequestDTO;
 import cl.ipss.albumlaminas.dto.AlbumResponseDTO;
 import cl.ipss.albumlaminas.entity.Album;
-import cl.ipss.albumlaminas.exception.BusinessValidationException;
+import cl.ipss.albumlaminas.exception.DuplicateResourceException;
 import cl.ipss.albumlaminas.exception.ResourceNotFoundException;
 import cl.ipss.albumlaminas.repository.AlbumRepository;
 import cl.ipss.albumlaminas.service.AlbumService;
@@ -32,7 +32,7 @@ public class AlbumServiceImpl implements AlbumService {
     @Transactional(rollbackFor = Exception.class)
     public AlbumResponseDTO crear(AlbumRequestDTO request) {
         if (albumRepository.existsByNombreIgnoreCase(request.getNombre().trim())) {
-            throw new BusinessValidationException(
+            throw new DuplicateResourceException(
                     "Ya existe un album registrado con el nombre: " + request.getNombre());
         }
 
@@ -69,7 +69,7 @@ public class AlbumServiceImpl implements AlbumService {
         String nuevoNombre = request.getNombre().trim();
         if (!album.getNombre().equalsIgnoreCase(nuevoNombre)
                 && albumRepository.existsByNombreIgnoreCase(nuevoNombre)) {
-            throw new BusinessValidationException(
+            throw new DuplicateResourceException(
                     "Ya existe otro album con el nombre: " + nuevoNombre);
         }
 
