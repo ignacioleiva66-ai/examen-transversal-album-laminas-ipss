@@ -3,6 +3,7 @@ package cl.ipss.albumlaminas.exception;
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.http.converter.HttpMessageNotReadableException;
 import org.springframework.orm.ObjectOptimisticLockingFailureException;
 import org.springframework.validation.FieldError;
 import org.springframework.web.bind.MethodArgumentNotValidException;
@@ -39,6 +40,14 @@ public class GlobalExceptionHandler {
     })
     public ResponseEntity<Map<String, Object>> handleConflict(Exception ex) {
         return buildResponse(HttpStatus.CONFLICT, "Conflicto de integridad o recurso duplicado", ex.getMessage(), null);
+    }
+
+    /**
+     * Maneja JSON malformado o tipos de datos incompatibles devolviendo HTTP 400 Bad Request.
+     */
+    @ExceptionHandler(HttpMessageNotReadableException.class)
+    public ResponseEntity<Map<String, Object>> handleUnreadableMessage(HttpMessageNotReadableException ex) {
+        return buildResponse(HttpStatus.BAD_REQUEST, "Cuerpo JSON invalido", ex.getMostSpecificCause().getMessage(), null);
     }
 
     /**
