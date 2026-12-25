@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coleccionistas de Láminas — Examen Transversal IPSS</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+    <div class="container topbar-inner">
+        <div>
+            <h1>Gestión de Álbumes y Láminas</h1>
+            <p class="subtitle">API REST Spring Boot + MySQL 8 + Auditoría en Tiempo Real</p>
+        </div>
+        <div class="user-box">
+            <label for="usuarioInput">Usuario Auditor (X-Usuario):</label>
+            <input id="usuarioInput" type="text" value="ignacio.leiva">
+        </div>
+    </div>
+</header>
+
+<main class="container grid-layout">
+    <!-- Columna Izquierda: Álbumes y Creación -->
+    <section class="card">
+        <h2>1. Mis Álbumes</h2>
+        <form id="albumForm" class="form-grid">
+            <input type="text" id="albumNombre" placeholder="Nombre del álbum (ej. Mundial Qatar 2022)" required>
+            <input type="date" id="albumFecha" value="2022-08-24" required>
+            <input type="text" id="albumTipos" placeholder="Tipos (Normales, Holográficas)" value="Normales, Holográficas" required>
+            <input type="number" id="albumTotal" placeholder="Total esperadas" min="1" value="10" required>
+            <button type="submit" class="btn btn-primary">Crear Álbum</button>
+        </form>
+        <div id="albumList" class="album-list"></div>
+    </section>
+
+    <!-- Columna Derecha: Láminas, Faltantes, Repetidas y Auditoría -->
+    <section class="card">
+        <div class="section-header">
+            <h2 id="selectedAlbumTitle">2. Detalle del Álbum</h2>
+            <div class="tabs">
+                <button class="tab active" data-tab="laminas">Láminas</button>
+                <button class="tab" data-tab="faltantes">Faltantes</button>
+                <button class="tab" data-tab="repetidas">Repetidas</button>
+                <button class="tab" data-tab="auditoria">Auditoría</button>
+            </div>
+        </div>
+
+        <div id="tab-laminas" class="tab-panel active">
+            <form id="laminaForm" class="inline-form">
+                <input type="number" id="lamNum" placeholder="N°" min="1" required>
+                <input type="text" id="lamNombre" placeholder="Nombre de la lámina" required>
+                <input type="text" id="lamTipo" placeholder="Tipo (Normal/Especial)" value="Normal" required>
+                <input type="number" id="lamCant" placeholder="Cant." min="0" value="1" required>
+                <button type="submit" class="btn btn-primary">Agregar Lámina</button>
+            </form>
+            <table class="data-table">
+                <thead>
+                <tr>
+                    <th>N°</th>
+                    <th>Nombre</th>
+                    <th>Tipo</th>
+                    <th>Cant.</th>
+                    <th>Repetidas</th>
+                    <th>Estado</th>
+                    <th>Foto</th>
+                </tr>
+                </thead>
+                <tbody id="laminasBody"></tbody>
+            </table>
+        </div>
+
+        <div id="tab-faltantes" class="tab-panel">
+            <div id="faltantesBox" class="summary-box">Selecciona un álbum para ver sus faltantes.</div>
+        </div>
+
+        <div id="tab-repetidas" class="tab-panel">
+            <div id="repetidasBox" class="summary-box">Selecciona un álbum para ver sus repetidas.</div>
+        </div>
+
+        <div id="tab-auditoria" class="tab-panel">
+            <table class="data-table">
+                <thead>
+                <tr>
+                    <th>Entidad</th>
+                    <th>Acción</th>
+                    <th>Detalle</th>
+                    <th>Usuario</th>
+                    <th>Fecha/Hora</th>
+                </tr>
+                </thead>
+                <tbody id="auditoriaBody"></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<div id="toast" class="toast hidden"></div>
+<script src="/app.js"></script>
+</body>
+</html>
