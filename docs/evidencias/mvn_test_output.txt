@@ -4,16 +4,758 @@
 [INFO] Building album-laminas 1.0.0
 [INFO]   from pom.xml
 [INFO] --------------------------------[ jar ]---------------------------------
+Downloading from central: https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi-starter-webmvc-ui/2.6.0/springdoc-openapi-starter-webmvc-ui-2.6.0.pom
+Progress (1): 1.7 kB
+Progress (1): 1.8 kB
+Progress (1): 1.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi-starter-webmvc-ui/2.6.0/springdoc-openapi-starter-webmvc-ui-2.6.0.pom (1.8 kB at 3.7 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi/2.6.0/springdoc-openapi-2.6.0.pom
+Progress (1): 1.1 kB
+Progress (1): 1.3 kB
+Progress (1): 3.4 kB
+Progress (1): 6.8 kB
+Progress (1): 9.2 kB
+Progress (1): 10 kB 
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi/2.6.0/springdoc-openapi-2.6.0.pom (10 kB at 141 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-parent/3.3.0/spring-boot-starter-parent-3.3.0.pom
+Progress (1): 1.1 kB
+Progress (1): 1.1 kB
+Progress (1): 3.8 kB
+Progress (1): 7.9 kB
+Progress (1): 11 kB 
+Progress (1): 13 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-parent/3.3.0/spring-boot-starter-parent-3.3.0.pom (13 kB at 171 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-dependencies/3.3.0/spring-boot-dependencies-3.3.0.pom
+Progress (1): 995 B
+Progress (1): 1.1 kB
+Progress (1): 2.9 kB
+Progress (1): 5.3 kB
+Progress (1): 6.7 kB
+Progress (1): 9.1 kB
+Progress (1): 11 kB 
+Progress (1): 16 kB
+Progress (1): 25 kB
+Progress (1): 35 kB
+Progress (1): 40 kB
+Progress (1): 48 kB
+Progress (1): 57 kB
+Progress (1): 63 kB
+Progress (1): 75 kB
+Progress (1): 84 kB
+Progress (1): 88 kB
+Progress (1): 96 kB
+Progress (1): 103 kB
+Progress (1): 103 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-dependencies/3.3.0/spring-boot-dependencies-3.3.0.pom (103 kB at 685 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/zipkin/reporter2/zipkin-reporter-bom/3.4.0/zipkin-reporter-bom-3.4.0.pom
+Progress (1): 756 B
+Progress (1): 859 B
+Progress (1): 2.4 kB
+Progress (1): 6.0 kB
+Progress (1): 6.4 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/io/zipkin/reporter2/zipkin-reporter-bom/3.4.0/zipkin-reporter-bom-3.4.0.pom (6.4 kB at 52 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/groovy/groovy-bom/4.0.21/groovy-bom-4.0.21.pom
+Progress (1): 870 B
+Progress (1): 930 B
+Progress (1): 4.0 kB
+Progress (1): 7.3 kB
+Progress (1): 10 kB 
+Progress (1): 14 kB
+Progress (1): 18 kB
+Progress (1): 20 kB
+Progress (1): 26 kB
+Progress (1): 27 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/groovy/groovy-bom/4.0.21/groovy-bom-4.0.21.pom (27 kB at 395 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/infinispan/infinispan-bom/15.0.4.Final/infinispan-bom-15.0.4.Final.pom
+Progress (1): 1.1 kB
+Progress (1): 1.2 kB
+Progress (1): 7.3 kB
+Progress (1): 18 kB 
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/infinispan/infinispan-bom/15.0.4.Final/infinispan-bom-15.0.4.Final.pom (18 kB at 260 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/infinispan/infinispan-build-configuration-parent/15.0.4.Final/infinispan-build-configuration-parent-15.0.4.Final.pom
+Progress (1): 1.0 kB
+Progress (1): 1.1 kB
+Progress (1): 3.4 kB
+Progress (1): 5.6 kB
+Progress (1): 6.9 kB
+Progress (1): 9.2 kB
+Progress (1): 11 kB 
+Progress (1): 13 kB
+Progress (1): 16 kB
+Progress (1): 19 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/infinispan/infinispan-build-configuration-parent/15.0.4.Final/infinispan-build-configuration-parent-15.0.4.Final.pom (19 kB at 222 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-bom/2.17.1/jackson-bom-2.17.1.pom
+Progress (1): 924 B
+Progress (1): 1.0 kB
+Progress (1): 2.9 kB
+Progress (1): 8.4 kB
+Progress (1): 15 kB 
+Progress (1): 19 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-bom/2.17.1/jackson-bom-2.17.1.pom (19 kB at 223 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/glassfish/jersey/jersey-bom/3.1.6/jersey-bom-3.1.6.pom
+Progress (1): 841 B
+Progress (1): 913 B
+Progress (1): 9.8 kB
+Progress (1): 20 kB 
+Progress (1): 21 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/glassfish/jersey/jersey-bom/3.1.6/jersey-bom-3.1.6.pom (21 kB at 164 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/ee4j/project/1.0.8/project-1.0.8.pom
+Progress (1): 872 B
+Progress (1): 2.5 kB
+Progress (1): 5.0 kB
+Progress (1): 8.2 kB
+Progress (1): 12 kB 
+Progress (1): 15 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/ee4j/project/1.0.8/project-1.0.8.pom (15 kB at 174 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/jetty/ee10/jetty-ee10-bom/12.0.9/jetty-ee10-bom-12.0.9.pom
+Progress (1): 1.1 kB
+Progress (1): 4.6 kB
+Progress (1): 9.2 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/jetty/ee10/jetty-ee10-bom/12.0.9/jetty-ee10-bom-12.0.9.pom (9.2 kB at 132 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-bom/12.0.9/jetty-bom-12.0.9.pom
+Progress (1): 1.1 kB
+Progress (1): 4.5 kB
+Progress (1): 14 kB 
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-bom/12.0.9/jetty-bom-12.0.9.pom (14 kB at 179 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-bom/1.9.24/kotlin-bom-1.9.24.pom
+Progress (1): 911 B
+Progress (1): 5.4 kB
+Progress (1): 9.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-bom/1.9.24/kotlin-bom-1.9.24.pom (9.1 kB at 104 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-bom/1.13.0/micrometer-bom-1.13.0.pom
+Progress (1): 1.1 kB
+Progress (1): 7.7 kB
+Progress (1): 8.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-bom/1.13.0/micrometer-bom-1.13.0.pom (8.6 kB at 107 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-tracing-bom/1.3.0/micrometer-tracing-bom-1.3.0.pom
+Progress (1): 1.0 kB
+Progress (1): 3.9 kB
+Progress (1): 4.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-tracing-bom/1.3.0/micrometer-tracing-bom-1.3.0.pom (4.5 kB at 72 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-bom/4.1.110.Final/netty-bom-4.1.110.Final.pom
+Progress (1): 791 B
+Progress (1): 2.4 kB
+Progress (1): 12 kB 
+Progress (1): 14 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-bom/4.1.110.Final/netty-bom-4.1.110.Final.pom (14 kB at 186 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/pulsar/pulsar-bom/3.2.3/pulsar-bom-3.2.3.pom
+Progress (1): 803 B
+Progress (1): 2.4 kB
+Progress (1): 4.5 kB
+Progress (1): 14 kB 
+Progress (1): 26 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/pulsar/pulsar-bom/3.2.3/pulsar-bom-3.2.3.pom (26 kB at 316 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/projectreactor/reactor-bom/2023.0.6/reactor-bom-2023.0.6.pom
+Progress (1): 911 B
+Progress (1): 4.5 kB
+Progress (1): 4.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/io/projectreactor/reactor-bom/2023.0.6/reactor-bom-2023.0.6.pom (4.8 kB at 75 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/amqp/spring-amqp-bom/3.1.5/spring-amqp-bom-3.1.5.pom
+Progress (1): 967 B
+Progress (1): 3.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/amqp/spring-amqp-bom/3.1.5/spring-amqp-bom-3.1.5.pom (3.9 kB at 55 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-bom/2024.0.0/spring-data-bom-2024.0.0.pom
+Progress (1): 969 B
+Progress (1): 2.6 kB
+Progress (1): 5.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-bom/2024.0.0/spring-data-bom-2024.0.0.pom (5.5 kB at 89 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-framework-bom/6.1.8/spring-framework-bom-6.1.8.pom
+Progress (1): 980 B
+Progress (1): 5.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-framework-bom/6.1.8/spring-framework-bom-6.1.8.pom (5.8 kB at 104 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/integration/spring-integration-bom/6.3.0/spring-integration-bom-6.3.0.pom
+Progress (1): 962 B
+Progress (1): 7.1 kB
+Progress (1): 10 kB 
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/integration/spring-integration-bom/6.3.0/spring-integration-bom-6.3.0.pom (10 kB at 156 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/pulsar/spring-pulsar-bom/1.1.0/spring-pulsar-bom-1.1.0.pom
+Progress (1): 979 B
+Progress (1): 2.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/pulsar/spring-pulsar-bom/1.1.0/spring-pulsar-bom-1.1.0.pom (2.9 kB at 49 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/restdocs/spring-restdocs-bom/3.0.1/spring-restdocs-bom-3.0.1.pom
+Progress (1): 1.1 kB
+Progress (1): 2.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/restdocs/spring-restdocs-bom/3.0.1/spring-restdocs-bom-3.0.1.pom (2.6 kB at 42 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-bom/6.3.0/spring-security-bom-6.3.0.pom
+Progress (1): 977 B
+Progress (1): 5.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-bom/6.3.0/spring-security-bom-6.3.0.pom (5.3 kB at 95 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/session/spring-session-bom/3.3.0/spring-session-bom-3.3.0.pom
+Progress (1): 986 B
+Progress (1): 2.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/session/spring-session-bom/3.3.0/spring-session-bom-3.3.0.pom (2.9 kB at 51 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi-starter-webmvc-api/2.6.0/springdoc-openapi-starter-webmvc-api-2.6.0.pom
+Progress (1): 1.6 kB
+Progress (1): 1.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi-starter-webmvc-api/2.6.0/springdoc-openapi-starter-webmvc-api-2.6.0.pom (1.8 kB at 34 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi-starter-common/2.6.0/springdoc-openapi-starter-common-2.6.0.pom
+Progress (1): 1.8 kB
+Progress (1): 4.4 kB
+Progress (1): 4.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi-starter-common/2.6.0/springdoc-openapi-starter-common-2.6.0.pom (4.7 kB at 82 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/swagger/core/v3/swagger-core-jakarta/2.2.22/swagger-core-jakarta-2.2.22.pom
+Progress (1): 1.8 kB
+Progress (1): 5.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/io/swagger/core/v3/swagger-core-jakarta/2.2.22/swagger-core-jakarta-2.2.22.pom (5.6 kB at 103 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/swagger/core/v3/swagger-project-jakarta/2.2.22/swagger-project-jakarta-2.2.22.pom
+Progress (1): 1.4 kB
+Progress (1): 3.4 kB
+Progress (1): 6.2 kB
+Progress (1): 11 kB 
+Progress (1): 16 kB
+Progress (1): 22 kB
+Progress (1): 23 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/io/swagger/core/v3/swagger-project-jakarta/2.2.22/swagger-project-jakarta-2.2.22.pom (23 kB at 285 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/swagger/core/v3/swagger-annotations-jakarta/2.2.22/swagger-annotations-jakarta-2.2.22.pom
+Progress (1): 1.9 kB
+Progress (1): 3.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/io/swagger/core/v3/swagger-annotations-jakarta/2.2.22/swagger-annotations-jakarta-2.2.22.pom (3.3 kB at 60 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/swagger/core/v3/swagger-models-jakarta/2.2.22/swagger-models-jakarta-2.2.22.pom
+Progress (1): 2.1 kB
+Progress (1): 3.4 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/io/swagger/core/v3/swagger-models-jakarta/2.2.22/swagger-models-jakarta-2.2.22.pom (3.4 kB at 64 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.17.2/jackson-dataformat-yaml-2.17.2.pom
+Progress (1): 973 B
+Progress (1): 2.5 kB
+Progress (1): 2.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.17.2/jackson-dataformat-yaml-2.17.2.pom (2.6 kB at 42 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformats-text/2.17.2/jackson-dataformats-text-2.17.2.pom
+Progress (1): 1.2 kB
+Progress (1): 3.0 kB
+Progress (1): 3.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformats-text/2.17.2/jackson-dataformats-text-2.17.2.pom (3.5 kB at 63 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/webjars/swagger-ui/5.17.14/swagger-ui-5.17.14.pom
+Progress (1): 1.5 kB
+Progress (1): 1.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/webjars/swagger-ui/5.17.14/swagger-ui-5.17.14.pom (1.5 kB at 14 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi-starter-webmvc-ui/2.6.0/springdoc-openapi-starter-webmvc-ui-2.6.0.jar
+Progress (1): 7.4/23 kB
+Progress (1): 16/23 kB 
+Progress (1): 23 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi-starter-webmvc-ui/2.6.0/springdoc-openapi-starter-webmvc-ui-2.6.0.jar (23 kB at 62 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi-starter-webmvc-api/2.6.0/springdoc-openapi-starter-webmvc-api-2.6.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi-starter-common/2.6.0/springdoc-openapi-starter-common-2.6.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/swagger/core/v3/swagger-core-jakarta/2.2.22/swagger-core-jakarta-2.2.22.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/swagger/core/v3/swagger-annotations-jakarta/2.2.22/swagger-annotations-jakarta-2.2.22.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/swagger/core/v3/swagger-models-jakarta/2.2.22/swagger-models-jakarta-2.2.22.jar
+Progress (1): 7.7/496 kB
+Progress (1): 16/496 kB 
+Progress (1): 25/496 kB
+Progress (1): 41/496 kB
+Progress (1): 57/496 kB
+Progress (1): 74/496 kB
+Progress (1): 90/496 kB
+Progress (1): 106/496 kB
+Progress (1): 123/496 kB
+Progress (1): 131/496 kB
+Progress (1): 147/496 kB
+Progress (1): 164/496 kB
+Progress (1): 180/496 kB
+Progress (1): 188/496 kB
+Progress (1): 205/496 kB
+Progress (1): 213/496 kB
+Progress (1): 229/496 kB
+Progress (1): 246/496 kB
+Progress (1): 262/496 kB
+Progress (1): 279/496 kB
+Progress (1): 295/496 kB
+Progress (1): 311/496 kB
+Progress (1): 328/496 kB
+Progress (1): 344/496 kB
+Progress (1): 360/496 kB
+Progress (1): 377/496 kB
+Progress (1): 393/496 kB
+Progress (1): 410/496 kB
+Progress (2): 410/496 kB | 0.9/48 kB
+Progress (2): 426/496 kB | 0.9/48 kB
+Progress (2): 426/496 kB | 2.3/48 kB
+Progress (2): 426/496 kB | 3.6/48 kB
+Progress (2): 426/496 kB | 5.0/48 kB
+Progress (2): 426/496 kB | 6.4/48 kB
+Progress (2): 426/496 kB | 7.7/48 kB
+Progress (2): 442/496 kB | 7.7/48 kB
+Progress (2): 442/496 kB | 8.2/48 kB
+Progress (2): 442/496 kB | 9.6/48 kB
+Progress (2): 459/496 kB | 9.6/48 kB
+Progress (2): 459/496 kB | 11/48 kB 
+Progress (2): 459/496 kB | 12/48 kB
+Progress (2): 459/496 kB | 14/48 kB
+Progress (2): 459/496 kB | 15/48 kB
+Progress (2): 459/496 kB | 16/48 kB
+Progress (2): 459/496 kB | 18/48 kB
+Progress (2): 459/496 kB | 19/48 kB
+Progress (2): 475/496 kB | 19/48 kB
+Progress (2): 475/496 kB | 21/48 kB
+Progress (2): 475/496 kB | 22/48 kB
+Progress (2): 475/496 kB | 23/48 kB
+Progress (2): 475/496 kB | 25/48 kB
+Progress (2): 475/496 kB | 26/48 kB
+Progress (2): 475/496 kB | 27/48 kB
+Progress (2): 475/496 kB | 29/48 kB
+Progress (2): 492/496 kB | 29/48 kB
+Progress (2): 492/496 kB | 30/48 kB
+Progress (2): 492/496 kB | 31/48 kB
+Progress (2): 496 kB | 31/48 kB    
+Progress (2): 496 kB | 33/48 kB
+Progress (2): 496 kB | 34/48 kB
+Progress (2): 496 kB | 36/48 kB
+Progress (2): 496 kB | 37/48 kB
+Progress (2): 496 kB | 38/48 kB
+Progress (2): 496 kB | 40/48 kB
+Progress (2): 496 kB | 41/48 kB
+Progress (2): 496 kB | 42/48 kB
+Progress (2): 496 kB | 44/48 kB
+Progress (2): 496 kB | 45/48 kB
+Progress (2): 496 kB | 47/48 kB
+Progress (2): 496 kB | 48/48 kB
+Progress (2): 496 kB | 48 kB   
+Progress (3): 496 kB | 48 kB | 0.9/136 kB
+Progress (4): 496 kB | 48 kB | 0.9/136 kB | 0.9/43 kB
+Progress (4): 496 kB | 48 kB | 0.9/136 kB | 2.3/43 kB
+Progress (4): 496 kB | 48 kB | 2.3/136 kB | 2.3/43 kB
+Progress (4): 496 kB | 48 kB | 2.3/136 kB | 3.2/43 kB
+Progress (4): 496 kB | 48 kB | 3.6/136 kB | 3.2/43 kB
+Progress (4): 496 kB | 48 kB | 3.6/136 kB | 4.5/43 kB
+Progress (4): 496 kB | 48 kB | 5.0/136 kB | 4.5/43 kB
+Progress (4): 496 kB | 48 kB | 5.0/136 kB | 5.9/43 kB
+Progress (4): 496 kB | 48 kB | 5.0/136 kB | 7.3/43 kB
+Progress (4): 496 kB | 48 kB | 6.4/136 kB | 7.3/43 kB
+Progress (4): 496 kB | 48 kB | 7.7/136 kB | 7.3/43 kB
+Progress (4): 496 kB | 48 kB | 9.1/136 kB | 7.3/43 kB
+Progress (4): 496 kB | 48 kB | 10/136 kB | 7.3/43 kB 
+Progress (4): 496 kB | 48 kB | 12/136 kB | 7.3/43 kB
+Progress (4): 496 kB | 48 kB | 13/136 kB | 7.3/43 kB
+Progress (4): 496 kB | 48 kB | 15/136 kB | 7.3/43 kB
+Progress (4): 496 kB | 48 kB | 16/136 kB | 7.3/43 kB
+Progress (4): 496 kB | 48 kB | 17/136 kB | 7.3/43 kB
+Progress (4): 496 kB | 48 kB | 19/136 kB | 7.3/43 kB
+Progress (4): 496 kB | 48 kB | 20/136 kB | 7.3/43 kB
+Progress (4): 496 kB | 48 kB | 21/136 kB | 7.3/43 kB
+Progress (4): 496 kB | 48 kB | 23/136 kB | 7.3/43 kB
+Progress (4): 496 kB | 48 kB | 23/136 kB | 8.7/43 kB
+Progress (4): 496 kB | 48 kB | 24/136 kB | 8.7/43 kB
+Progress (4): 496 kB | 48 kB | 25/136 kB | 8.7/43 kB
+Progress (4): 496 kB | 48 kB | 25/136 kB | 10/43 kB 
+Progress (4): 496 kB | 48 kB | 26/136 kB | 10/43 kB
+Progress (4): 496 kB | 48 kB | 26/136 kB | 11/43 kB
+Progress (4): 496 kB | 48 kB | 26/136 kB | 13/43 kB
+Progress (4): 496 kB | 48 kB | 27/136 kB | 13/43 kB
+Progress (4): 496 kB | 48 kB | 27/136 kB | 14/43 kB
+Progress (4): 496 kB | 48 kB | 29/136 kB | 14/43 kB
+Progress (4): 496 kB | 48 kB | 29/136 kB | 15/43 kB
+Progress (4): 496 kB | 48 kB | 30/136 kB | 15/43 kB
+Progress (4): 496 kB | 48 kB | 30/136 kB | 17/43 kB
+Progress (4): 496 kB | 48 kB | 31/136 kB | 17/43 kB
+Progress (4): 496 kB | 48 kB | 31/136 kB | 18/43 kB
+Progress (4): 496 kB | 48 kB | 33/136 kB | 18/43 kB
+Progress (4): 496 kB | 48 kB | 33/136 kB | 20/43 kB
+Progress (4): 496 kB | 48 kB | 33/136 kB | 21/43 kB
+Progress (4): 496 kB | 48 kB | 34/136 kB | 21/43 kB
+Progress (4): 496 kB | 48 kB | 34/136 kB | 22/43 kB
+Progress (4): 496 kB | 48 kB | 36/136 kB | 22/43 kB
+Progress (4): 496 kB | 48 kB | 36/136 kB | 24/43 kB
+Progress (4): 496 kB | 48 kB | 36/136 kB | 25/43 kB
+Progress (4): 496 kB | 48 kB | 37/136 kB | 25/43 kB
+Progress (4): 496 kB | 48 kB | 37/136 kB | 26/43 kB
+Progress (4): 496 kB | 48 kB | 38/136 kB | 26/43 kB
+Progress (4): 496 kB | 48 kB | 38/136 kB | 28/43 kB
+Progress (4): 496 kB | 48 kB | 40/136 kB | 28/43 kB
+Progress (4): 496 kB | 48 kB | 40/136 kB | 29/43 kB
+Progress (4): 496 kB | 48 kB | 41/136 kB | 29/43 kB
+Progress (4): 496 kB | 48 kB | 41/136 kB | 31/43 kB
+Progress (4): 496 kB | 48 kB | 41/136 kB | 32/43 kB
+Progress (4): 496 kB | 48 kB | 42/136 kB | 32/43 kB
+Progress (4): 496 kB | 48 kB | 44/136 kB | 32/43 kB
+Progress (4): 496 kB | 48 kB | 44/136 kB | 33/43 kB
+Progress (4): 496 kB | 48 kB | 45/136 kB | 33/43 kB
+Progress (4): 496 kB | 48 kB | 45/136 kB | 35/43 kB
+Progress (4): 496 kB | 48 kB | 46/136 kB | 35/43 kB
+Progress (4): 496 kB | 48 kB | 46/136 kB | 36/43 kB
+Progress (5): 496 kB | 48 kB | 46/136 kB | 36/43 kB | 0.9/230 kB
+Progress (5): 496 kB | 48 kB | 46/136 kB | 37/43 kB | 0.9/230 kB
+Progress (5): 496 kB | 48 kB | 48/136 kB | 37/43 kB | 0.9/230 kB
+Progress (5): 496 kB | 48 kB | 48/136 kB | 37/43 kB | 2.3/230 kB
+Progress (5): 496 kB | 48 kB | 49/136 kB | 37/43 kB | 2.3/230 kB
+Progress (5): 496 kB | 48 kB | 49/136 kB | 39/43 kB | 2.3/230 kB
+Progress (5): 496 kB | 48 kB | 49/136 kB | 39/43 kB | 3.6/230 kB
+Progress (5): 496 kB | 48 kB | 51/136 kB | 39/43 kB | 3.6/230 kB
+Progress (5): 496 kB | 48 kB | 51/136 kB | 40/43 kB | 3.6/230 kB
+Progress (5): 496 kB | 48 kB | 51/136 kB | 40/43 kB | 5.0/230 kB
+Progress (5): 496 kB | 48 kB | 52/136 kB | 40/43 kB | 5.0/230 kB
+Progress (5): 496 kB | 48 kB | 52/136 kB | 42/43 kB | 5.0/230 kB
+Progress (5): 496 kB | 48 kB | 52/136 kB | 42/43 kB | 6.4/230 kB
+Progress (5): 496 kB | 48 kB | 53/136 kB | 42/43 kB | 6.4/230 kB
+Progress (5): 496 kB | 48 kB | 53/136 kB | 43 kB | 6.4/230 kB   
+Progress (5): 496 kB | 48 kB | 53/136 kB | 43 kB | 7.7/230 kB
+Progress (5): 496 kB | 48 kB | 55/136 kB | 43 kB | 7.7/230 kB
+Progress (5): 496 kB | 48 kB | 55/136 kB | 43 kB | 8.2/230 kB
+Progress (5): 496 kB | 48 kB | 57/136 kB | 43 kB | 8.2/230 kB
+Progress (5): 496 kB | 48 kB | 57/136 kB | 43 kB | 9.6/230 kB
+Progress (5): 496 kB | 48 kB | 62/136 kB | 43 kB | 9.6/230 kB
+Progress (5): 496 kB | 48 kB | 62/136 kB | 43 kB | 11/230 kB 
+Progress (5): 496 kB | 48 kB | 62/136 kB | 43 kB | 12/230 kB
+Progress (5): 496 kB | 48 kB | 62/136 kB | 43 kB | 14/230 kB
+Progress (5): 496 kB | 48 kB | 62/136 kB | 43 kB | 15/230 kB
+Progress (5): 496 kB | 48 kB | 66/136 kB | 43 kB | 15/230 kB
+Progress (5): 496 kB | 48 kB | 66/136 kB | 43 kB | 16/230 kB
+Progress (5): 496 kB | 48 kB | 66/136 kB | 43 kB | 18/230 kB
+Progress (5): 496 kB | 48 kB | 70/136 kB | 43 kB | 18/230 kB
+Progress (5): 496 kB | 48 kB | 70/136 kB | 43 kB | 19/230 kB
+Progress (5): 496 kB | 48 kB | 70/136 kB | 43 kB | 21/230 kB
+Progress (5): 496 kB | 48 kB | 74/136 kB | 43 kB | 21/230 kB
+Progress (5): 496 kB | 48 kB | 74/136 kB | 43 kB | 22/230 kB
+Progress (5): 496 kB | 48 kB | 74/136 kB | 43 kB | 23/230 kB
+Progress (5): 496 kB | 48 kB | 78/136 kB | 43 kB | 23/230 kB
+Progress (5): 496 kB | 48 kB | 78/136 kB | 43 kB | 25/230 kB
+Progress (5): 496 kB | 48 kB | 78/136 kB | 43 kB | 26/230 kB
+Progress (5): 496 kB | 48 kB | 83/136 kB | 43 kB | 26/230 kB
+Progress (5): 496 kB | 48 kB | 83/136 kB | 43 kB | 27/230 kB
+Progress (5): 496 kB | 48 kB | 87/136 kB | 43 kB | 27/230 kB
+Progress (5): 496 kB | 48 kB | 87/136 kB | 43 kB | 29/230 kB
+Progress (5): 496 kB | 48 kB | 87/136 kB | 43 kB | 30/230 kB
+Progress (5): 496 kB | 48 kB | 91/136 kB | 43 kB | 30/230 kB
+Progress (5): 496 kB | 48 kB | 91/136 kB | 43 kB | 31/230 kB
+Progress (5): 496 kB | 48 kB | 91/136 kB | 43 kB | 33/230 kB
+Progress (5): 496 kB | 48 kB | 95/136 kB | 43 kB | 33/230 kB
+Progress (5): 496 kB | 48 kB | 95/136 kB | 43 kB | 34/230 kB
+Progress (5): 496 kB | 48 kB | 95/136 kB | 43 kB | 36/230 kB
+Progress (5): 496 kB | 48 kB | 95/136 kB | 43 kB | 37/230 kB
+Progress (5): 496 kB | 48 kB | 98/136 kB | 43 kB | 37/230 kB
+Progress (5): 496 kB | 48 kB | 98/136 kB | 43 kB | 38/230 kB
+Progress (5): 496 kB | 48 kB | 103/136 kB | 43 kB | 38/230 kB
+Progress (5): 496 kB | 48 kB | 107/136 kB | 43 kB | 38/230 kB
+Progress (5): 496 kB | 48 kB | 107/136 kB | 43 kB | 40/230 kB
+Progress (5): 496 kB | 48 kB | 107/136 kB | 43 kB | 41/230 kB
+Progress (5): 496 kB | 48 kB | 111/136 kB | 43 kB | 41/230 kB
+Progress (5): 496 kB | 48 kB | 111/136 kB | 43 kB | 42/230 kB
+Progress (5): 496 kB | 48 kB | 111/136 kB | 43 kB | 44/230 kB
+Progress (5): 496 kB | 48 kB | 115/136 kB | 43 kB | 44/230 kB
+Progress (5): 496 kB | 48 kB | 115/136 kB | 43 kB | 45/230 kB
+Progress (5): 496 kB | 48 kB | 115/136 kB | 43 kB | 46/230 kB
+Progress (5): 496 kB | 48 kB | 119/136 kB | 43 kB | 46/230 kB
+Progress (5): 496 kB | 48 kB | 119/136 kB | 43 kB | 48/230 kB
+Progress (5): 496 kB | 48 kB | 124/136 kB | 43 kB | 48/230 kB
+Progress (5): 496 kB | 48 kB | 124/136 kB | 43 kB | 49/230 kB
+Progress (5): 496 kB | 48 kB | 124/136 kB | 43 kB | 51/230 kB
+Progress (5): 496 kB | 48 kB | 128/136 kB | 43 kB | 51/230 kB
+Progress (5): 496 kB | 48 kB | 128/136 kB | 43 kB | 52/230 kB
+Progress (5): 496 kB | 48 kB | 128/136 kB | 43 kB | 53/230 kB
+Progress (5): 496 kB | 48 kB | 128/136 kB | 43 kB | 55/230 kB
+Progress (5): 496 kB | 48 kB | 128/136 kB | 43 kB | 57/230 kB
+Progress (5): 496 kB | 48 kB | 128/136 kB | 43 kB | 62/230 kB
+Progress (5): 496 kB | 48 kB | 128/136 kB | 43 kB | 66/230 kB
+Progress (5): 496 kB | 48 kB | 132/136 kB | 43 kB | 66/230 kB
+Progress (5): 496 kB | 48 kB | 132/136 kB | 43 kB | 70/230 kB
+Progress (5): 496 kB | 48 kB | 136/136 kB | 43 kB | 70/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 70/230 kB    
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 74/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 78/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 83/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 87/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 91/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 95/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 98/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 103/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 107/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 111/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 115/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 119/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 124/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 128/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 131/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 135/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 140/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 144/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 148/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 152/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 156/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 161/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 165/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 169/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 173/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 178/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 182/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 186/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 190/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 195/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 197/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 201/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 205/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 209/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 214/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 218/230 kB
+Progress (5): 496 kB | 48 kB | 136 kB | 43 kB | 230 kB    
+                                                      
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi-starter-common/2.6.0/springdoc-openapi-starter-common-2.6.0.jar (496 kB at 4.3 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.17.2/jackson-dataformat-yaml-2.17.2.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/swagger/core/v3/swagger-models-jakarta/2.2.22/swagger-models-jakarta-2.2.22.jar (136 kB at 1.1 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/webjars/swagger-ui/5.17.14/swagger-ui-5.17.14.jar
+Progress (4): 48 kB | 43 kB | 230 kB | 7.7/55 kB
+Progress (4): 48 kB | 43 kB | 230 kB | 11/55 kB 
+                                               
+Downloaded from central: https://repo.maven.apache.org/maven2/io/swagger/core/v3/swagger-core-jakarta/2.2.22/swagger-core-jakarta-2.2.22.jar (230 kB at 1.6 MB/s)
+Progress (3): 48 kB | 43 kB | 28/55 kB
+Progress (3): 48 kB | 43 kB | 44/55 kB
+Progress (3): 48 kB | 43 kB | 55 kB   
+Progress (4): 48 kB | 43 kB | 55 kB | 0/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.1/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.1/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.1/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.1/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.1/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.1/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.1/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.1/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.1/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.1/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.1/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.1/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.2/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.2/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.2/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.2/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.2/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.2/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.3/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.3/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.3/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.3/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.3/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.3/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.4/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.4/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.4/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.4/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.4/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.4/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.5/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.5/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.5/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.5/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.5/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.5/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.6/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.6/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.6/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.6/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.6/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.6/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.7/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.7/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.7/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.7/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.7/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.7/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.8/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.8/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.8/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.8/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.8/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.8/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.9/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.9/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.9/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.9/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.9/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 0.9/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 1.0/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 1.0/3.1 MB
+Progress (4): 48 kB | 43 kB | 55 kB | 1.0/3.1 MB
+                                                
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.17.2/jackson-dataformat-yaml-2.17.2.jar (55 kB at 295 kB/s)
+Progress (3): 48 kB | 43 kB | 1.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.2/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.2/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.2/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.2/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.2/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.2/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.3/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.3/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.3/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.3/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.3/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.3/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.4/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.4/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.4/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.4/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.4/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.4/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.5/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.5/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.5/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.5/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.5/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.5/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.6/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.6/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.6/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.6/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.6/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.6/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.7/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.7/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.7/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.7/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.7/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.7/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.8/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.8/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.8/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.8/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.8/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.8/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.9/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.9/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.9/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.9/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.9/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.9/3.1 MB
+Progress (3): 48 kB | 43 kB | 1.9/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.2/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.2/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.2/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.2/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.2/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.2/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.3/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.3/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.3/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.3/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.3/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.3/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.4/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.4/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.4/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.4/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.4/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.4/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.4/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.5/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.5/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.5/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.5/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.5/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.5/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.6/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.6/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.6/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.6/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.6/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.6/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.7/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.7/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.7/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.7/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.7/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.7/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.8/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.8/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.8/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.8/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.8/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.8/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.9/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.9/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.9/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.9/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.9/3.1 MB
+Progress (3): 48 kB | 43 kB | 2.9/3.1 MB
+Progress (3): 48 kB | 43 kB | 3.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 3.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 3.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 3.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 3.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 3.0/3.1 MB
+Progress (3): 48 kB | 43 kB | 3.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 3.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 3.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 3.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 3.1/3.1 MB
+Progress (3): 48 kB | 43 kB | 3.1 MB    
+                                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/webjars/swagger-ui/5.17.14/swagger-ui-5.17.14.jar (3.1 MB at 9.1 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi-starter-webmvc-api/2.6.0/springdoc-openapi-starter-webmvc-api-2.6.0.jar (43 kB at 63 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/swagger/core/v3/swagger-annotations-jakarta/2.2.22/swagger-annotations-jakarta-2.2.22.jar (48 kB at 40 kB/s)
 [INFO] 
 [INFO] --- clean:3.3.2:clean (default-clean) @ album-laminas ---
-[INFO] Deleting C:\Users\nacho\.gemini\antigravity\scratch\album-laminas-ipss\target
 [INFO] 
 [INFO] --- resources:3.3.1:resources (default-resources) @ album-laminas ---
 [INFO] Copying 1 resource from src\main\resources to target\classes
 [INFO] Copying 0 resource from src\main\resources to target\classes
 [INFO] 
 [INFO] --- compiler:3.13.0:compile (default-compile) @ album-laminas ---
-[INFO] Recompiling the module because of changed source code.
+[INFO] Recompiling the module because of changed dependency.
 [INFO] Compiling 29 source files with javac [debug parameters release 17] to target\classes
 [INFO] 
 [INFO] --- resources:3.3.1:testResources (default-testResources) @ album-laminas ---
@@ -30,8 +772,8 @@
 [INFO]  T E S T S
 [INFO] -------------------------------------------------------
 [INFO] Running cl.ipss.albumlaminas.AlbumLaminaIntegrationTest
-21:51:32.667 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [cl.ipss.albumlaminas.AlbumLaminaIntegrationTest]: AlbumLaminaIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-21:51:32.830 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration cl.ipss.albumlaminas.AlbumLaminasApplication for test class cl.ipss.albumlaminas.AlbumLaminaIntegrationTest
+12:37:30.359 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [cl.ipss.albumlaminas.AlbumLaminaIntegrationTest]: AlbumLaminaIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+12:37:30.538 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration cl.ipss.albumlaminas.AlbumLaminasApplication for test class cl.ipss.albumlaminas.AlbumLaminaIntegrationTest
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -42,26 +784,26 @@
 
  :: Spring Boot ::                (v3.3.5)
 
-2026-12-14T21:51:33.395-03:00  INFO 17628 --- [album-laminas] [           main] c.i.a.AlbumLaminaIntegrationTest         : Starting AlbumLaminaIntegrationTest using Java 17.0.14 with PID 17628 (started by nacho in C:\Users\nacho\.gemini\antigravity\scratch\album-laminas-ipss)
-2026-12-14T21:51:33.397-03:00  INFO 17628 --- [album-laminas] [           main] c.i.a.AlbumLaminaIntegrationTest         : No active profile set, falling back to 1 default profile: "default"
-2026-12-14T21:51:34.318-03:00  INFO 17628 --- [album-laminas] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-14T21:51:34.423-03:00  INFO 17628 --- [album-laminas] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 92 ms. Found 3 JPA repository interfaces.
-2026-12-14T21:51:35.174-03:00  INFO 17628 --- [album-laminas] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-12-14T21:51:35.281-03:00  INFO 17628 --- [album-laminas] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
-2026-12-14T21:51:35.352-03:00  INFO 17628 --- [album-laminas] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2026-12-14T21:51:35.878-03:00  INFO 17628 --- [album-laminas] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-14T21:51:35.925-03:00  INFO 17628 --- [album-laminas] [           main] com.zaxxer.hikari.HikariDataSource       : AlbumLaminasHikariPool - Starting...
-2026-12-14T21:51:36.200-03:00  INFO 17628 --- [album-laminas] [           main] com.zaxxer.hikari.pool.HikariPool        : AlbumLaminasHikariPool - Added connection conn0: url=jdbc:h2:mem:album_laminas_test user=SA
-2026-12-14T21:51:36.201-03:00  INFO 17628 --- [album-laminas] [           main] com.zaxxer.hikari.HikariDataSource       : AlbumLaminasHikariPool - Start completed.
-2026-12-14T21:51:37.613-03:00  INFO 17628 --- [album-laminas] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-14T21:51:37.640-03:00  INFO 17628 --- [album-laminas] [           main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@2d94279f] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
-2026-12-14T21:51:37.653-03:00  INFO 17628 --- [album-laminas] [           main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@6920fa35] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
-2026-12-14T21:51:37.688-03:00  INFO 17628 --- [album-laminas] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-14T21:51:38.883-03:00  INFO 17628 --- [album-laminas] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-14T21:51:38.883-03:00  INFO 17628 --- [album-laminas] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-14T21:51:38.885-03:00  INFO 17628 --- [album-laminas] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
-2026-12-14T21:51:38.907-03:00  INFO 17628 --- [album-laminas] [           main] c.i.a.AlbumLaminaIntegrationTest         : Started AlbumLaminaIntegrationTest in 5.86 seconds (process running for 7.132)
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.849 s -- in cl.ipss.albumlaminas.AlbumLaminaIntegrationTest
+2026-12-25T12:37:31.097-03:00  INFO 34308 --- [album-laminas] [           main] c.i.a.AlbumLaminaIntegrationTest         : Starting AlbumLaminaIntegrationTest using Java 17.0.14 with PID 34308 (started by nacho in C:\Users\nacho\.gemini\antigravity\scratch\album-laminas-ipss)
+2026-12-25T12:37:31.098-03:00  INFO 34308 --- [album-laminas] [           main] c.i.a.AlbumLaminaIntegrationTest         : No active profile set, falling back to 1 default profile: "default"
+2026-12-25T12:37:32.478-03:00  INFO 34308 --- [album-laminas] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-25T12:37:32.572-03:00  INFO 34308 --- [album-laminas] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 83 ms. Found 3 JPA repository interfaces.
+2026-12-25T12:37:33.364-03:00  INFO 34308 --- [album-laminas] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-25T12:37:33.485-03:00  INFO 34308 --- [album-laminas] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-12-25T12:37:33.548-03:00  INFO 34308 --- [album-laminas] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-25T12:37:34.129-03:00  INFO 34308 --- [album-laminas] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-25T12:37:34.178-03:00  INFO 34308 --- [album-laminas] [           main] com.zaxxer.hikari.HikariDataSource       : AlbumLaminasHikariPool - Starting...
+2026-12-25T12:37:34.489-03:00  INFO 34308 --- [album-laminas] [           main] com.zaxxer.hikari.pool.HikariPool        : AlbumLaminasHikariPool - Added connection conn0: url=jdbc:h2:mem:album_laminas_test user=SA
+2026-12-25T12:37:34.499-03:00  INFO 34308 --- [album-laminas] [           main] com.zaxxer.hikari.HikariDataSource       : AlbumLaminasHikariPool - Start completed.
+2026-12-25T12:37:35.924-03:00  INFO 34308 --- [album-laminas] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-25T12:37:35.949-03:00  INFO 34308 --- [album-laminas] [           main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@45b2b0ed] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-12-25T12:37:35.963-03:00  INFO 34308 --- [album-laminas] [           main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@17635531] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-12-25T12:37:35.999-03:00  INFO 34308 --- [album-laminas] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-25T12:37:37.415-03:00  INFO 34308 --- [album-laminas] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-25T12:37:37.416-03:00  INFO 34308 --- [album-laminas] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-25T12:37:37.418-03:00  INFO 34308 --- [album-laminas] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-25T12:37:37.443-03:00  INFO 34308 --- [album-laminas] [           main] c.i.a.AlbumLaminaIntegrationTest         : Started AlbumLaminaIntegrationTest in 6.69 seconds (process running for 8.305)
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.775 s -- in cl.ipss.albumlaminas.AlbumLaminaIntegrationTest
 [INFO] 
 [INFO] Results:
 [INFO] 
@@ -70,6 +812,6 @@
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  13.875 s
-[INFO] Finished at: 2026-12-14T21:51:40-03:00
+[INFO] Total time:  37.125 s
+[INFO] Finished at: 2026-12-25T12:37:39-03:00
 [INFO] ------------------------------------------------------------------------
